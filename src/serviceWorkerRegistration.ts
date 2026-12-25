@@ -1,5 +1,5 @@
 export const registerServiceWorker = (): void => {
-  if (process.env.NODE_ENV !== "production") {
+  if (!import.meta.env.PROD) {
     return;
   }
 
@@ -8,7 +8,7 @@ export const registerServiceWorker = (): void => {
   }
 
   window.addEventListener("load", () => {
-    const swUrl = `${process.env.PUBLIC_URL}/service-worker.js`;
+    const swUrl = `${import.meta.env.BASE_URL}service-worker.js`;
 
     navigator.serviceWorker
       .register(swUrl)
