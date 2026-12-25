@@ -19,6 +19,7 @@ import meomeokno from "../assets/images/meomeokno.png";
 import cafficiency from "../assets/images/cafficiency.png";
 import mukgall from "../assets/images/mukgall.png";
 import harness from "../assets/images/harness.png";
+import pdf2hwpx from "../assets/images/pdf2hwpx.png";
 
 export const projects: Project[] = [
   {
@@ -166,5 +167,13 @@ export const projects: Project[] = [
     imageUrl: harness,
     projectUrl: "https://github.com/mukhoplus/mukho-harness",
     githubUrl: "https://github.com/mukhoplus/mukho-harness",
+  },
+  {
+    id: 19,
+    title: "PDF2HWPX",
+    description: "교재 PDF·이미지를 편집 가능한 HWPX로 변환하는 서비스",
+    imageUrl: pdf2hwpx,
+    projectUrl: "https://pdf2hwpx-bmqu.onrender.com/",
+    githubUrl: "https://github.com/mukhoplus/PDF2hwpx",
   },
 ];

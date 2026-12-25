@@ -97,6 +97,11 @@ const DISCOGRAPHY_RELEASE_SPECS: ReleaseMetadataSpec[] = [
     releaseYear: 2026,
     releaseGrade: "EP",
   },
+  {
+    baseProjectId: 19,
+    releaseYear: 2026,
+    releaseGrade: "Single",
+  },
 ];
 
 const baseProjectMap = new Map<number, Project>(
